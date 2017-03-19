@@ -6,4 +6,4 @@ Entity Framework is Microsoft's data access platform. [Entity Framework Core](ht
 
 [MongoDb](https://docs.mongodb.com/) is a free, open-source, and highly popular No-SQL (ie: schema-less) structured document database. Records are stored concisely as single documents that contain all relevant data and metadata - including nested sub-documents and arrays - without the need for expensive joins to reconstruct the data when querying the database. 
 
-MongoDb supports a wide range of operating systems and CPU architectures, making it an ideal database solution for many projects where other database technologies would be prohibitively expensive. This projects opens the door to MongoDb for .NET applications using EntityFrameworkCore.
+MongoDb supports a wide range of operating systems and CPU architectures, making it an ideal database solution for many projects where other database technologies would be prohibitively expensive. This project opens the door to MongoDb for .NET applications using EntityFrameworkCore. Click here to [get started](https://github.com/crhairr/EntityFrameworkCore.MongoDb/wiki/Getting-Started).
