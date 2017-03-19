@@ -9,7 +9,7 @@ CI preview builds can be found on the [EFCore-MongoDb feed](https://www.myget.or
 
 To get started with the MyGet feed, add the NuGet package source on your dev machine by executing the follow command from the NuGet Package Manager Console:
 
-```Powershell
+```dosbatch
 nuget sources add -name EFCore-MongoDb -Source https://www.myget.org/gallery/efcore-mongodb
 ```
 
