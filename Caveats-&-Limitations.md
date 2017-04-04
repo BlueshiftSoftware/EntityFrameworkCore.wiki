@@ -20,3 +20,4 @@ This list highlights the most common schematic problems with MongoDB document da
 
 ### Data Migrations
 
+While MongoDB does not have support for schemas, it does have rich facilities for database and collection administration including renaming collections and fields, changing indexes, and even changing data types. As such, data versioning and migrations are fully possible with MongoDB. Exposing these facilities through EFCore-MongoDB is currently on the backlog.
