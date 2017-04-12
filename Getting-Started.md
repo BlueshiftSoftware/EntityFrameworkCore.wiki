@@ -27,8 +27,7 @@ nuget sources add -name EFCore-MongoDb -Source https://www.myget.org/gallery/efc
 If you are contributing to the code, you should also add the following package sources to ensure that you get the latest EF Core preview builds:
 
 ```XML
-    <add key="AspNetVNext" value="https://www.myget.org/F/aspnetvnext/api/v3/index.json" />
-    <add key="NETCore" value="https://dotnet.myget.org/F/dotnet-core/api/v3/index.json" />
+    <add key="AspNetCore" value="https://dotnet.myget.org/F/aspnetcore-ci-dev/api/v3/index.json" />
 ```
 
 With the package source in place, you can install the package itself:
