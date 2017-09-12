@@ -18,7 +18,7 @@ Because there is no schema, it can be expensive to determine the general model f
 
 For example, some data architectures may require a document to reference documents in other collections. In this scenario, there is no server-side metadata to indicate the related collections: the process of navigating inter-collection relationships is handled purely by the client framework.
 
-Some architectures may also employ certain conventions that ignore empty or default field values on insert. The values of such fields are inferred by the client-side framework when querying the database, and there is no server-side metadata to indicate the intended defaults.
+Some architectures may also employ certain conventions that ignore empty or default field values on insert. These fields will not exist at all in the database: their values are intended to be inferred by the client-side framework as some default, and there is no server-side metadata to indicate those intended defaults.
 
 Likewise, some architectures may store polymorphic document hierarchies within a single collection. In such a case, documents within the same collection may have greatly varying fields, with no server-side metadata to reflect which fields belong to which discriminators. Without access to the client framework code, it would be impossible to distinguish between whether a field is missing from one document because it's only a member of a different sub-hierarchy, or because it was set to its default value.
 
