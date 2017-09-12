@@ -1,3 +1,9 @@
+### Non-Relational Data
+
+As a NoSQL, document database, MongoDB was originally to store non-relational, arbitrarily structured document data in a single collection. Recent versions of MongoDB have, however, introduced a [`$lookup` operator](https://docs.mongodb.com/manual/reference/operator/aggregation/lookup/) that allow for the execution of certain types of server-side joins.
+
+EFCore-MongoDB does not yet fully support `$lookup`. Schemas that contain foreign key relationships and navigations will not work as expected. Please refer to [this guide](https://www.mongodb.com/blog/post/6-rules-of-thumb-for-mongodb-schema-design-part-1) for best practices in designing schemas that work well with MongoDB, as well as hints at how to work with your data.
+
 ### Pre-release for Complex Types
 
 EFCore-MongoDB is currently in _pre-release_, and will not be available as a "fully stable" release until after the [EntityFramework Core platform has full support for Complex Types](https://github.com/aspnet/EntityFramework/issues/246). This may mean that any application using EFCore-MongoDB will be consuming an "unstable" pre-release package for quite some time. Every effort will be made to ensure that pre-release versioning reflects any potentially breaking changes so that early adopters and contributors don't find their code breaking when pulling CI builds.
