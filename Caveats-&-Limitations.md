@@ -1,6 +1,6 @@
 ### Non-Relational Data
 
-As a NoSQL, document database, MongoDB was originally to store non-relational, arbitrarily structured document data in a single collection. Recent versions of MongoDB have, however, introduced a [`$lookup` operator](https://docs.mongodb.com/manual/reference/operator/aggregation/lookup/) that allow for the execution of certain types of server-side joins.
+As a NoSQL, document database, MongoDB was originally designed to store non-relational, arbitrarily structured document data in a single collection. Recent versions of MongoDB have, however, introduced a [`$lookup` operator](https://docs.mongodb.com/manual/reference/operator/aggregation/lookup/) that allow for the execution of certain types of server-side joins.
 
 EFCore-MongoDB does not yet fully support `$lookup`. Schemas that contain foreign key relationships and navigations will not work as expected. Please refer to [this guide](https://www.mongodb.com/blog/post/6-rules-of-thumb-for-mongodb-schema-design-part-1) for best practices in designing schemas that work well with MongoDB, as well as hints at how to work with your data.
 
