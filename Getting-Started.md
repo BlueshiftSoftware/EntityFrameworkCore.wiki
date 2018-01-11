@@ -27,7 +27,8 @@ nuget sources add -name EFCore-MongoDb -Source https://www.myget.org/gallery/efc
 While EFCore-MongoDB remains in preview, it will be built against the latest preview builds of .NET Core libraries. In order to get those libraries, you'll need to add the follow package source as well:
 
 ```XML
-    <add key="AspNetCore" value="https://dotnet.myget.org/F/aspnetcore-ci-dev/api/v3/index.json" />
+
+     <add key="AspNetCore" value="https://dotnet.myget.org/F/aspnetcore-dev/api/v3/index.json" />
 ```
 
 **NOTE**: this package source will also be required if you are contributing to the code, but is already included in the repository's local NuGet.config.
