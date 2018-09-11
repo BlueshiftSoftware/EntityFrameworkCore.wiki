@@ -11,7 +11,7 @@ September - Preview 2
 October - RTM
 
 
-EFCore-MongoDB will also transition over to my LLC - Blueshift Software - around this time. I am in the process of setting up accounts with GitHub and 3rd party services (AppVeyor, Travis CI, MyGet, etc).
+EFCore-MongoDB will also transition over to my LLC - Blueshift Software - around this time. As of this post, I am still in the process of setting up accounts with GitHub and 3rd party services (AppVeyor, Travis CI, MyGet, etc). Once the transition is complete, current links to this repo will forward to the new account on GitHub. Also, I will still be maintaining the code: it will just show up under the name of my LLC.
 
 
 ### New features
